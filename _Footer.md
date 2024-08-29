@@ -1,9 +1,8 @@
-<html>
-<body>
-<!--StartFragment-->
-|Integrantes | Correo | Rol|
--- | -- | --
-|Lorenzo Antonio Salas | lasalas@ucentral.edu.co | Desarrollador|
-|Elsa Patero | elsapatero@ucentral.edu.co | Desarrollador|
-|Vinni | vinni9@gmail.com | Asesor|
+## Integrantes y Roles
 
+| Nombre          | Rol                    | Contacto                   |
+|-----------------|------------------------|----------------------------|
+| Juan Pérez      | Desarrollador Backend   | juan.perez@email.com       |
+| María García    | Desarrolladora Frontend | maria.garcia@email.com     |
+| Luis Martínez   | Gestor de Proyecto      | luis.martinez@email.com    |
+| Ana López       | Diseñadora UX/UI        | ana.lopez@email.com        |
