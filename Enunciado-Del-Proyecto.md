@@ -1,10 +1,10 @@
 # Título: 
-Desafíos en la Gestión de un Emprendimiento en Crecimiento
+Gestión de Emprendimientos 
 
 # Contexto:
 Mariana es una joven emprendedora que ha lanzado un negocio de productos ecológicos y sostenibles. Su emprendimiento ha crecido rápidamente, y ahora ofrece una variedad de productos que van desde alimentos orgánicos hasta artículos de limpieza eco-amigables. A medida que su clientela aumenta, Mariana se enfrenta a nuevos desafíos que dificultan la gestión eficiente de su negocio.
 
-# Desafíos:
+### Desafíos:
 
 Gestión de Inventario: Con la expansión de su catálogo de productos, Mariana tiene dificultades para mantener un control preciso del inventario. A menudo, se encuentra con productos agotados sin darse cuenta, lo que resulta en retrasos en los pedidos y una mala experiencia para los clientes.
 
@@ -16,7 +16,8 @@ Visibilidad y Marketing: Aunque Mariana tiene una presencia en redes sociales, n
 
 Sostenibilidad y Transparencia: Como negocio ecológico, Mariana quiere asegurarse de que sus operaciones sean transparentes para sus clientes, mostrando claramente el origen de los productos, sus certificaciones y el impacto ambiental.
 
-Solución Propuesta:
+
+### Solución Propuesta:
 
 Una página web de e-commerce específicamente diseñada para gestionar emprendimientos como el de Mariana podría ofrecer las siguientes soluciones:
 
