@@ -1,4 +1,4 @@
-## Integrantes y Roles
+# Proyecto Gestión de Emprendimientos
 
 | Nombre          |    Contacto             |Rol                         |
 |-----------------|------------------------ |----------------------------|
