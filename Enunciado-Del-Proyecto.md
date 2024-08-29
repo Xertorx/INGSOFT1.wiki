@@ -1,4 +1,5 @@
-# Título: Desafíos en la Gestión de un Emprendimiento en Crecimiento
+# Título: 
+Desafíos en la Gestión de un Emprendimiento en Crecimiento
 
 # Contexto:
 Mariana es una joven emprendedora que ha lanzado un negocio de productos ecológicos y sostenibles. Su emprendimiento ha crecido rápidamente, y ahora ofrece una variedad de productos que van desde alimentos orgánicos hasta artículos de limpieza eco-amigables. A medida que su clientela aumenta, Mariana se enfrenta a nuevos desafíos que dificultan la gestión eficiente de su negocio.
