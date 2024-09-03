@@ -5,15 +5,16 @@
 ____
 
 **Análisis**
-[Requerimientos](https://github.com/Xertorx/INGSOFT1/wiki/Requerimientos)
-[Casos de Uso](https://github.com/Xertorx/INGSOFT1/wiki/Casos-de-Uso)
-[Historias de usuario](https://github.com/Xertorx/INGSOFT1/wiki/Historias-de-Usuario)
+
+* [Requerimientos](https://github.com/Xertorx/INGSOFT1/wiki/Requerimientos)
+* [Casos de Uso](https://github.com/Xertorx/INGSOFT1/wiki/Casos-de-Uso)
+* [Historias de usuario](https://github.com/Xertorx/INGSOFT1/wiki/Historias-de-Usuario)
 
 ___
 
 **Diseño UML de la solución**
 
-[Diseño UML de la solución](https://github.com/Xertorx/INGSOFT1/wiki/Dise%C3%B1o-UML-de-la-Solucion)
+* [Diseño UML de la solución](https://github.com/Xertorx/INGSOFT1/wiki/Dise%C3%B1o-UML-de-la-Solucion)
 
 ___
 
