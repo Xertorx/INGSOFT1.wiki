@@ -1,7 +1,7 @@
 
 Código | Nombre Corto | Prioridad
 -- | -- | --
-CU01 | Registro de Emprendedor | Alta
+(CU01)(https://github.com/Xertorx/INGSOFT1/wiki/CU01-Registro-de-Emprendedores) | Registro de Emprendedor | Alta
 CU02 | Completar Perfil de Emprendedor | Media
 CU03 | Crear Proyecto | Alta
 CU04 | Asociar Emprendedores con Proyectos | Media
