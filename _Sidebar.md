@@ -8,7 +8,6 @@ ____
 
 * [Requerimientos](https://github.com/Xertorx/INGSOFT1/wiki/Requerimientos)
 * [Casos de Uso](https://github.com/Xertorx/INGSOFT1/wiki/Casos-de-Uso)
-* [Historias de usuario](https://github.com/Xertorx/INGSOFT1/wiki/Historias-de-Usuario)
 
 ___
 
