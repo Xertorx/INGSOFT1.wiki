@@ -1,4 +1,3 @@
-# Casos de Uso
 
 Código | Nombre Corto | Prioridad
 -- | -- | --
