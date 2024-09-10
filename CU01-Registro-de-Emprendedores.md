@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Autor |@Tatanboy |
 | Nombre | < < Nombre corto con verbo en infinitivo > > |
 | Descripción | < < Detalle > > |
 | Datos salida| < < Listado o N/A > >  |
