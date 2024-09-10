@@ -1,10 +1,9 @@
 ### Registro de Emprendedores
 ## Identificación
 
-| Campo| Información|
-| -----| ---- |
+
+| Caso de Uso | CU01 Registro de Usuarios
 | Autor |Jhonatan Ortiz|
-| Nombre | Registrar usuarios|
 | Descripción | < < Detalle > > |
 | Datos salida| < < Listado o N/A > >  |
 | Actor | < < rol que ejecuta > >|
