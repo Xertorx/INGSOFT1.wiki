@@ -3,8 +3,8 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor |@Tatanboy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
+| Autor |Jhonatan Ortiz|
+| Nombre | Registrar usuarios|
 | Descripción | < < Detalle > > |
 | Datos salida| < < Listado o N/A > >  |
 | Actor | < < rol que ejecuta > >|
