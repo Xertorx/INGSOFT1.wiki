@@ -21,6 +21,7 @@ Actor | Sistema
   | 2. Crea el perfil del emprendedor en la base de datos.
   | 3. Envía una notificación de confirmación de registro exitoso.
 
+
 # Excepciones
 Paso | Solución
 -- | --
