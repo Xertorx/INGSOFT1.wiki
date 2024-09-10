@@ -12,7 +12,7 @@ Precondiciones | El usuario debe tener una cuenta en el sistema.
 Postcondiciones | El emprendedor queda registrado en el sistema con su perfil creado.
 Mockup | [Imagen de pantalla del formulario de registro de emprendedores]
 
-##Flujo
+# Flujo
 Actor | Sistema
 -- | --
 1. El usuario accede a la opción "Registro de emprendedores". |  
@@ -21,7 +21,7 @@ Actor | Sistema
   | 2. Crea el perfil del emprendedor en la base de datos.
   | 3. Envía una notificación de confirmación de registro exitoso.
 
-##Excepciones
+# Excepciones
 Paso | Solución
 -- | --
 3. El usuario ingresa un correo electrónico ya registrado. | El sistema muestra un mensaje de error indicando que el correo ya está en uso.
