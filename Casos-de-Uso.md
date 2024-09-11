@@ -2,6 +2,7 @@
 Código | Nombre Corto | Prioridad
 -- | -- | --
 [CU01](https://github.com/Xertorx/INGSOFT1/wiki/CU01-Registro-de-Emprendedores) | Registro de usuarios | Alta
+[CU02](https://github.com/Xertorx/INGSOFT1/wiki/CU01-Registro-de-Emprendedores) | Inicio de Sesión     | Alta
 [CU02](https://github.com/Xertorx/INGSOFT1/wiki/CU02-Completar-Perfil-de-Emprendedor) | Completar Perfil de Emprendedor | Media
 [CU03](https://github.com/Xertorx/INGSOFT1/wiki/CU03-Crear-Proyecto) | Crear Proyecto | Alta
 [CU04](https://github.com/Xertorx/INGSOFT1/wiki/CU04-Asociar-Emprendedores-con-Proyectos) | Asociar Emprendedores con Proyectos | Media
