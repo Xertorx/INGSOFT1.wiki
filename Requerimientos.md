@@ -1,4 +1,4 @@
-Código | Descripción | Rol 1 | Rol 2
+Código | Descripción | Rol  | Usuario Funcional
 -- | -- | -- | --
 RQ01 | El sistema debe permitir registrar a los usuarios con sus datos básicos: Nombres, Apellidos, Correo electrónico, Tipo de documento, Número de documento, Número de teléfono y Fecha de nacimiento. Los usuarios registrados deben tener por defecto el rol de “Emprendedores”. | Emprendedor | Usuario
 RQ02 | El sistema debe permitir el inicio de sesión de los usuarios registrados mediante un correo y contraseña. | Desarrollador | Usuario
