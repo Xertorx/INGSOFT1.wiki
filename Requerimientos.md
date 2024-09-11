@@ -1,6 +1,6 @@
 Código | Descripción | Rol 1 | Rol 2
 -- | -- | -- | --
-RQ01 | El sistema debe permitir registrar a los usuarios con sus datos básicos: Nombres, Apellidos, Correo electrónico, Tipo de documento, Número de documento, Número de teléfono y Fecha de nacimiento. | Desarrollador | Usuario
+RQ01 | El sistema debe permitir registrar a los usuarios con sus datos básicos: Nombres, Apellidos, Correo electrónico, Tipo de documento, Número de documento, Número de teléfono y Fecha de nacimiento. | Emprendedor | Usuario
 RQ02 | Los usuarios registrados deben tener por defecto el rol de “Emprendedores”. | Desarrollador | Usuario
 RQ03 | El sistema debe permitir el inicio de sesión de los usuarios registrados mediante un correo y contraseña. | Desarrollador | Usuario
 RQ04 | El sistema debe permitir al usuario administrador "Consultor de Marketing" crear, modificar o eliminar otros usuarios administradores y usuarios registrados en el sistema. | Desarrollador | Consultor de Marketing
