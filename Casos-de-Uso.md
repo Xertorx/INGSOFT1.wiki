@@ -2,7 +2,6 @@
 Código | Nombre Corto | Prioridad
 -- | -- | --
 | CU001  | Registro de Usuarios                                           | Alta      |
-| CU001  | Registro de Usuarios                                           | Alta      |
 | CU002  | Iniciar sesión                                                 | Alta      |
 | CU003  | Cerrar sesión                                                  | Media     |
 | CU004  | Crear usuario administrador                                    | Alta      |
