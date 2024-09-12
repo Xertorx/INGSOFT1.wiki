@@ -1,4 +1,4 @@
-### Modificar usuarios registrados
+### Habilitar/Deshabilitar cuenta de emprendedor
 ## Identificación
 
 | Campo| Información|
