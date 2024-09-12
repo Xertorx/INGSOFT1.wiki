@@ -2,7 +2,7 @@
 
 | Campo            | Información                                                                 |
 |------------------|-----------------------------------------------------------------------------|
-| **Autor**        | @Xertorx - 12/09/2024                                                       |
+| **Autor**        | @Juan- 12/09/2024                                                       |
 | **Nombre**       | Solicitar deshabilitación de perfil comercial                               |
 | **Descripción**  | El emprendedor podrá solicitar la deshabilitación de su perfil comercial, mediante el botón "Deshabilitar Cuenta" dentro de "Opciones de Usuario". Deberá proporcionar una justificación. |
 | **Datos entrada**| Justificación del emprendedor                                               |
