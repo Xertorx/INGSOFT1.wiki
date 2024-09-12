@@ -4,25 +4,25 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan 11/09/2024 |
-| Nombre | Habilitar o deshabilitar cuenta de emprendedores en Ecommerce |
-| Descripción | El sistema permite al administrador habilitar o deshabilitar la cuenta de emprendedores en el apartado de Ecommerce. |
-| Datos salida| Cuenta habilitada o deshabilitada  |
-| Actor | Administrador|
-| Requerimiento  base  | RQ-07|
-| Precondiciones  | Usuario emprendedor registrado |
-| Postcondiciones | Cuenta de Ecommerce habilitada o deshabilitada  |
+| Nombre | Registrar usuarios emprendedores |
+| Descripción | El sistema debe permitir registrar a los usuarios con sus datos básicos, y asignarles el rol de "Emprendedor" por defecto. |
+| Datos salida| Usuario emprendedor registrado  |
+| Actor | Usuario|
+| Requerimiento  base  | RQ-02|
+| Precondiciones  | N/A |
+| Postcondiciones | Usuario registrado como emprendedor  |
 | Mockup| N/A |
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Solicita habilitar o deshabilitar la cuenta de un emprendedor |  |
-| | 2. Realiza el cambio en el estado de la cuenta  |
+| 1. Ingresa sus datos básicos |  |
+| | 2. Registra al usuario y le asigna el rol de emprendedor  |
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 2. Error en la operación |Mostrar mensaje de error y solicitar repetición |
+| 2. Error en el registro |Solicitar corrección y repetir la operación |
