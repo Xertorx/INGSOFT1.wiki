@@ -3,8 +3,8 @@ Código | Nombre Corto | Prioridad
 -- | -- | --
 | CU001  | Registro de Usuarios                                           | Alta      |
 | CU001  | Registro de Usuarios                                           | Alta      |
-| CU002  | Iniciar sesión (RQ-03)                                         | Alta      |
-| CU003  | Cerrar sesión (RQ-04)                                          | Media     |
+| CU002  | Iniciar sesión                                                 | Alta      |
+| CU003  | Cerrar sesión                                                  | Media     |
 | CU004  | Crear usuario administrador                                    | Alta      |
 | CU005  | Modificar usuarios registrados                                 | Alta      |
 | CU006  | Habilitar/Deshabilitar cuenta de emprendedor                   | Media     |
