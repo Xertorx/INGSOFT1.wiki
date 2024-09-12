@@ -1,4 +1,4 @@
-### Registro de Emprendedores
+### Mostrar información personal del emprendedor
 ## Identificación
 
 | Campo| Información|
