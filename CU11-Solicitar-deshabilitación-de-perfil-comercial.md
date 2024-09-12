@@ -1,4 +1,4 @@
-### Registro de Emprendedores
+### Solicitar deshabilitación de perfil comercial
 ## Identificación
 
 | Campo| Información|
