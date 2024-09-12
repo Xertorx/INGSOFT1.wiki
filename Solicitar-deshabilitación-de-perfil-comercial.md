@@ -26,4 +26,4 @@
 
 | Paso  | Solución  |
 |-------|-----------|
-|       |           |
+|   4. El sistema no logra registrar la solicitud    | 4.1 El sistema mostrara un mensaje de que no es posible registrar la solcitud          |
