@@ -19,8 +19,8 @@
 |------------------|-----------------------------------------------------------------------------|
 | 1. El emprendedor accede a su perfil. | |
 | 2. Selecciona la opción "Deshabilitar perfil". | |
-| 3. Ingresa una justificación.        | |
-| 4. El sistema registra la solicitud. | |
+|         |3. Ingresa una justificación. |
+| |  4. El sistema registra la solicitud.|
 
 ## Excepciones
 
