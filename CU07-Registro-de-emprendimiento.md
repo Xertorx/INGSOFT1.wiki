@@ -4,25 +4,25 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
+| Nombre | Registro de Emprendimiento |
+| Descripción | El sistema permitirá a los usuarios registrar un emprendimiento nuevo proporcionando la información requerida. |
+| Datos salida| Confirmación del registro del emprendimiento.  |
+| Actor | Emprendedor|
+| Requerimiento  base  | RQ-08|
+| Precondiciones  | El usuario debe estar registrado y logueado. |
+| Postcondiciones | El emprendimiento queda registrado en el sistema.  |
+| Mockup| N/A |
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| 1. El emprendedor ingresa los datos del emprendimiento (nombre, NIT, descripción, etc.).	 |  |
+| | 2. El sistema valida los datos y registra el emprendimiento. |
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| 1. Error en los datos ingresados. |2. El sistema muestra un mensaje de error. |
