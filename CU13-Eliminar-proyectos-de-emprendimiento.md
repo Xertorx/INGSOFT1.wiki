@@ -1,4 +1,4 @@
-### Registro de Emprendedores
+### Eliminar proyectos de emprendimiento
 ## Identificación
 
 | Campo| Información|
