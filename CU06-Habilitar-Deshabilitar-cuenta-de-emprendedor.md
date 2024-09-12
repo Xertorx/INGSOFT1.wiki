@@ -1,4 +1,4 @@
-### Registro de Emprendedores
+### Habilitar/Deshabilitar cuenta de emprendedor
 ## Identificación
 
 | Campo| Información|
