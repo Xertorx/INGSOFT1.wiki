@@ -20,7 +20,7 @@
 | CU-17   | Mostrar emprendimientos en el WorkFlow y Ecommerce | Alta      |
 | CU-18   | Gestionar Workflow del plan de consultoría        | Alta      |
 | CU-19   | Proporcionar información y cargar archivos por etapa del Workflow | Alta |
-| CU-20   | Validar etapas del Workflow                       | Alta      |
+| CU-20   | Ver y Validar etapas del Workflow                       | Alta      |
 | CU-21   | Agregar imágenes y descripción para emprendimiento | Media    |
 | CU-22   | Cargar Emprendimiento en Ecommerce                | Alta      |
 | CU-23   | Acceso a Ecommerce según plan seleccionado        | Media     |
