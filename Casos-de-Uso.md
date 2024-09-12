@@ -1,6 +1,7 @@
 
 Código | Nombre Corto | Prioridad
 -- | -- | --
+| CU000   | Crear usuario administrador por defecto                           | Alta      |
 | CU001   | Registro de Usuarios                                              | Alta      |
 | CU002   | Iniciar sesión                                                    | Alta      |
 | CU003   | Cerrar sesión                                                     | Media     |
