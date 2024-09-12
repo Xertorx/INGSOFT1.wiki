@@ -17,13 +17,13 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| 1. Solicita modificar o eliminar un usuario|  |
+| | 2. Realiza la modificación o eliminación del usuario  |
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| 2. Error en la operación |Solicitar corrección o mostrar error |
 
