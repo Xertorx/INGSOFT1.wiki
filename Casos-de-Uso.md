@@ -12,7 +12,7 @@
 | CU-09   | Registro de datos del emprendimiento              | Alta      |
 | CU-10   | Mostrar información personal del emprendedor      | Media     |
 | CU-11   | Modificar información personal del emprendedor    | Media     |
-| CU-12   | Solicitar deshabilitación de perfil comercial (RQ-12) | Media  |
+| CU-12   | Solicitar deshabilitación de perfil comercial | Media  |
 | CU-13   | Inhabilitar emprendimientos                       | Media     |
 | CU-14   | Inhabilitar emprendedores                         | Alta      |
 | CU-15   | Ver detalles de emprendimientos                   | Alta      |
