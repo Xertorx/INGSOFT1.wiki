@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @Jhonatan- fecha en formato dd/MM/yyyy |
+| Autor | @Jhonatan 11/09/2024 |
 | Nombre | Habilitar o deshabilitar cuenta de emprendedores en Ecommerce |
 | Descripción | El sistema permite al administrador habilitar o deshabilitar la cuenta de emprendedores en el apartado de Ecommerce. |
 | Datos salida| Cuenta habilitada o deshabilitada  |
