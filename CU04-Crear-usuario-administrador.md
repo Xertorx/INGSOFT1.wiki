@@ -1,4 +1,4 @@
-### Registro de Emprendedores
+### Crear usuario administrador
 ## Identificación
 
 | Campo| Información|
