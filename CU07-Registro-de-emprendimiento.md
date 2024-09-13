@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Autor | @Jhonatan 12/09/2024 |
 | Nombre | Registro de Emprendimiento |
 | Descripción | El sistema permitirá a los usuarios registrar un emprendimiento nuevo proporcionando la información requerida. |
 | Datos salida| Confirmación del registro del emprendimiento.  |
