@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan 11/09/2024 |
-| Nombre | Registrar usuarios emprendedores |
+| Nombre | Iniciar Sesion |
 | Descripción | El sistema debe permitir iniciar sesión mediante el correo y contraseña registrados. |
 | Datos salida| Sesión Iniciada|
 | Actor | Usuario|
