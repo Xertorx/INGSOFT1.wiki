@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Autor | @Jhonatan 12/09/2024 |
 | Nombre | Registro de Datos del Emprendimiento |
 | Descripción | El sistema permitirá registrar información adicional sobre el emprendimiento, como ubicación, redes sociales y otros detalles. |
 | Datos salida| Confirmación de registro de los datos.  |
