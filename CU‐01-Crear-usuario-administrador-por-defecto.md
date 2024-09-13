@@ -1,4 +1,4 @@
-### CU001 - Crear usuario administrador por defecto
+### CU01 - Crear usuario administrador por defecto
 
 #### Identificación
 | Campo                | Información                               |
