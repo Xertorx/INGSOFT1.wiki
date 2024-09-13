@@ -8,7 +8,7 @@
 | Descripción | Se requiere que el sistema permita el registro de emprendedores dentro del sistema. El proceso de registro de un empren incluye la recopilación y validación de información esencial, como  Nombres, Apellidos, Correo electrónico, Tipo de documento, Número de documento, Número de teléfono y Fecha de nacimiento. |
 | Datos salida| Registro de Usuario dentro del sistema  |
 | Actor | Usuario Emprendedor|
-| Requerimiento  base  | |
+| Requerimiento  base  |RQ-02 |
 | Precondiciones  | Ingresar al apartado de "Registro" |
 | Postcondiciones | El Emprendedor podrá Iniciar sesión e interactuar con el sistema|
 | Mockup| N/A |
