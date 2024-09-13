@@ -9,8 +9,8 @@
 | Datos salida| N/A  |
 | Actor | Administrador|
 | Requerimiento  base  | RQ-07|
-| Precondiciones  | N/A |
-| Postcondiciones | Los datos adicionales se registran en el sistema.  |
+| Precondiciones  | Iniciar sesión  |
+| Postcondiciones | El plan se crea exitosamente |
 | Mockup|N/A |
 
 ## Flujo
