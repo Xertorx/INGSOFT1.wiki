@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | @Jhonatan - 11/09/2024 |
 | Nombre | Visualizar y modificar usuarios registrados |
-| Descripción | El administrador podrá visualizar y modificar los Nombres, Apellidos, Correo Electronico, Numero de telefono  |
+| Descripción | El administrador podrá visualizar y modificar los Nombres, Apellidos, Correo Electronico, Numero de telefono de los usuarios registrados en el sistema. |
 | Datos salida|  N/A   |
 | Actor | Administrador|
 | Requerimiento  base  | RQ-06|
