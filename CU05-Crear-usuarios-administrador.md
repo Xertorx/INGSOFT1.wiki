@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | @Jhonatan - 11/09/2024 |
 | Nombre | Crear Usuario Administrador |
-| Descripción | El sistema permitirá a los administradores crear nuevos usuarios administradores. |
+| Descripción | El sistema permitirá a los administradores crear nuevos usuarios administradores, ingresando Nombres, Apellidos, Teléfono, Fecha de nacimiento, Correo y Contraseña. |
 | Datos salida| Confirmación de creación del usuario.  |
 | Actor | Administrador|
 | Requerimiento  base  | RQ-05 |
