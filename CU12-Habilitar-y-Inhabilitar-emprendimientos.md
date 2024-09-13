@@ -5,9 +5,9 @@
 |---------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Autor**           | @Xertorx - 12/09/2024                                                                                                 |
 | **Nombre**          | Inhabilitar emprendimientos                                                                                            |
-| **Descripción**     | El administrador tendrá la opción de inhabilitar los emprendimientos registrados.                                      |
+| **Descripción**     | El administrador tendrá la opción de inhabilitar o habilitar los emprendimientos registrados.                                      |
 | **Datos entrada**   | Nombre de Emprendimiento                                                                                               |
-| **Datos salida**    | Confirmación del proceso<br>Estado del Emprendimiento: Deshabilitado                                                    |
+| **Datos salida**    | Confirmación del proceso<br>Estado del Emprendimiento: Deshabilitado o habilitado                                                    |
 | **Actor**           | Administrador                                                                                                         |
 | **Requerimiento base** | RQ-13                                                                                                              |
 | **Precondiciones**  | El Actor debe estar registrado en el sistema y haber iniciado sesión.<br>El perfil comercial debe estar en estado Activo. |
