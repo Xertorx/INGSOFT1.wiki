@@ -1,10 +1,10 @@
-### Modificar usuarios registrados
+### Visualizar y modificar usuarios registrados
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan - 11/09/2024 |
-| Nombre | Modificar Usuarios Registrados |
+| Nombre | Visualizar y modificar usuarios registrados |
 | Descripción | El sistema permitirá a los administradores modificar los datos de los usuarios registrados. |
 | Datos salida|  N/A   |
 | Actor | Administrador|
