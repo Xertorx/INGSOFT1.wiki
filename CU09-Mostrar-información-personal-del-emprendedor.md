@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Autor | @Jhonatan 12/09/2024 |
 | Nombre | Mostrar Información Personal del Emprendedor|
 | Descripción | El sistema mostrará la información personal del emprendedor en su perfil. |
 | Datos salida| Información personal del emprendedor. |
