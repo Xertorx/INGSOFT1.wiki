@@ -1,13 +1,13 @@
-###  Habilitar y Inhabilitar emprendimientos
+###  Habilitar y Inhabilitar emprendedores
 ## Identificación
 
 | Campo               | Información                                                                                                           |
 |---------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Autor**           | @Xertorx - 12/09/2024                                                                                                 |
-| **Nombre**          | Inhabilitar emprendimientos                                                                                            |
-| **Descripción**     | El administrador tendrá la opción de inhabilitar los emprendimientos registrados.                                      |
-| **Datos entrada**   | Nombre de Emprendimiento                                                                                               |
-| **Datos salida**    | Confirmación del proceso<br>Estado del Emprendimiento: Deshabilitado                                                    |
+| **Nombre**          | Habilitar y Inhabilitar emprendedores                                                                                            |
+| **Descripción**     | El administrador tendrá la opción de Habilitar y Inhabilitar los emprendedores registrados.                                      |
+| **Datos entrada**   | N/A |
+| **Datos salida**    | Confirmación del proceso<br>Estado del Emprendedor: Deshabilitado o Habilitado                                                  |
 | **Actor**           | Administrador                                                                                                         |
 | **Requerimiento base** | RQ-13                                                                                                              |
 | **Precondiciones**  | El Actor debe estar registrado en el sistema y haber iniciado sesión.<br>El perfil comercial debe estar en estado Activo. |
