@@ -20,8 +20,8 @@
 |-----------|-----------------------------------------|
 | 1. El administrador accede a la opción de solicitudes. |                                         |
 | 2. Da clic en la solicitud. |                                         |
-| 3. Muestra el título de la solicitud y la justificación. |                                         |
-| 4. Permite aceptar o rechazar la solicitud. |                                         |
+| |        3. Muestra el título de la solicitud y la justificación.                                 | 
+| |           4. Permite aceptar o rechazar la solicitud.                               |
 
 # Excepciones
 
