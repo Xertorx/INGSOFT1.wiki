@@ -1,28 +1,28 @@
-### Mostrar emprendimientos en el WorkFlow y Ecommerce
-## Identificación
+# Identificación
 
-| Campo| Información|
-| -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
+| Campo               | Información                                                                                                           |
+|---------------------|-----------------------------------------------------------------------------------------------------------------------|
+| **Autor**           | @Juan - 12/09/2024                                                                                                    |
+| **Nombre**          | Mostrar emprendimientos en el WorkFlow y Ecommerce                                                                    |
+| **Descripción**     | El administrador podrá ver dos opciones para ver los emprendimientos registrados: los emprendimientos activos en el proceso de WorkFlow y los que se encuentran en el Ecommerce. |
+| **Datos entrada**   | N/A                                                                                                                   |
+| **Datos salida**    | Botón para ver los emprendimientos registrados en el Ecommerce y otro para los que se encuentran en el WorkFlow.      |
+| **Actor**           | Administrador                                                                                                        |
+| **Requerimiento base** | RQ-15                                                                                                              |
+| **Precondiciones**  | El Actor debe estar registrado en el sistema y haber iniciado sesión.<br>Deben existir emprendimientos registrados.<br>El Actor debe haber ingresado al apartado de emprendimientos. |
+| **Postcondiciones** | Botones para ver la información.                                                                                      |
+| **Mockup**          | N/A                                                                                                                   |
 
-## Flujo
+# Flujo
 
-| Actor | Sistema|
-| -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| Actor     | Sistema                                |
+|-----------|----------------------------------------|
+| 1. El administrador accede a su cuenta (Inicia sesión). |                                        |
+| 2. El administrador se dirige al apartado de emprendimientos. |                                        |
+| 3. El sistema le mostrará 2 botones: uno para los emprendimientos en Ecommerce y otro para los emprendimientos que están en el WorkFlow. |                                        |
 
+# Excepciones
 
-## Excepciones
-
-| Paso | Solución|
-| -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| Paso                                                   | Solución                                                      |
+|--------------------------------------------------------|---------------------------------------------------------------|
+| 3. No se encuentran registrados ningún emprendimiento. | 3.1 El sistema mostrará el mensaje "No se han encontrado emprendimientos registrados". |
