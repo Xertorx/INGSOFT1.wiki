@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan 12/09/2024 |
-| Nombre | Registro de Datos del Emprendimiento |
-| Descripción |El administrador podrá crear un plan, el que tendrá titulo, descripción y precio |
+| Nombre | Crear planes |
+| Descripción |El administrador podrá crear los planes para el emprendedor, tendrán titulo, descripción y precio |
 | Datos salida| N/A  |
 | Actor | Administrador|
 | Requerimiento  base  | RQ-07|
