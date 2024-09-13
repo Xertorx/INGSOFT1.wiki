@@ -1,4 +1,4 @@
-### Registro de emprendimiento
+### Registro de datos del emprendimiento	
 ## Identificación
 
 | Campo| Información|
