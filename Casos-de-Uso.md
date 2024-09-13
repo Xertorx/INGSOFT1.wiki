@@ -4,7 +4,7 @@
 | Código | Descripción                                      | Prioridad |
 |--------|--------------------------------------------------|-----------|
 | [CU-01](https://github.com/Xertorx/INGSOFT1/wiki/CU01-Crear-usuario-administrador-por-defecto) | Crear usuario administrador por defecto          | Alta      |
-| [CU-02]() | Registro de Usuarios                            | Alta      |
+| [CU-02](https://github.com/Xertorx/INGSOFT1/wiki/CU02-Registro-de-usuarios) | Registro de Usuarios                            | Alta      |
 | [CU-03]() | Iniciar sesión                                  | Alta      |
 | [CU-04]()| Cerrar sesión                                   | Alta      |
 | [CU-05]() | Crear usuarios administradores                   | Alta      |
