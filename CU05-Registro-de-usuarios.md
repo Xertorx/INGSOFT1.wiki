@@ -11,7 +11,7 @@
 | Requerimiento  base  | |
 | Precondiciones  | Ingresar al apartado de "Registro" |
 | Postcondiciones | El Emprendedor podrá Iniciar sesión e interactuar con el sistema|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| N/A |
 
 ## Flujo
 
