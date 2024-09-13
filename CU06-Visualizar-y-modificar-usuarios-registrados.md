@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | @Jhonatan - 11/09/2024 |
 | Nombre | Visualizar y modificar usuarios registrados |
-| Descripción | El sistema permitirá a los administradores modificar los datos de los usuarios registrados. |
+| Descripción | El administrador podrá visualizar y modificar los Nombres, Apellidos, Correo Electronico, Numero de telefono y eliminar los Usuarios registrados en el sistema.  |
 | Datos salida|  N/A   |
 | Actor | Administrador|
 | Requerimiento  base  | RQ-06|
