@@ -5,11 +5,11 @@
 | -----| ---- |
 | Autor | @Jhonatan 12/09/2024 |
 | Nombre | Registro de Datos del Emprendimiento |
-| Descripción | El sistema permitirá registrar información adicional sobre el emprendimiento, como ubicación, redes sociales y otros detalles. |
-| Datos salida| Confirmación de registro de los datos.  |
-| Actor | Emprendedor|
-| Requerimiento  base  | RQ-09|
-| Precondiciones  | El emprendimiento debe estar registrado. |
+| Descripción |El administrador podrá crear un plan, el que tendrá titulo, descripción y precio |
+| Datos salida| N/A  |
+| Actor | Administrador|
+| Requerimiento  base  | RQ-07|
+| Precondiciones  | N/A |
 | Postcondiciones | Los datos adicionales se registran en el sistema.  |
 | Mockup|N/A |
 
@@ -17,8 +17,8 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. El emprendedor ingresa los datos adicionales del emprendimiento.	 |  |
-| | 2. El sistema valida y registra los datos.  |
+| 1. El administrador ingresa los datos adicionales del plan a crear.	 |  |
+| | 2. El sistema valida y registra los datos del plan creado.  |
 
 
 ## Excepciones
