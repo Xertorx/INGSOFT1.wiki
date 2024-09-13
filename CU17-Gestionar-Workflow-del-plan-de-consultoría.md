@@ -1,28 +1,29 @@
 ### Gestionar Workflow del plan de consultoría
-## Identificación
+# Identificación
 
-| Campo| Información|
-| -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
+| Campo               | Información                                                                                                           |
+|---------------------|-----------------------------------------------------------------------------------------------------------------------|
+| **Autor**           | @Juan - 12/09/2024                                                                                                    |
+| **Nombre**          | Gestionar Workflow del plan de consultoría                                                                            |
+| **Descripción**     | Se creará un Workflow para los emprendimientos que hayan adquirido el plan Consultoría. Este contará con 4 etapas. Si el usuario completa algunas de las etapas, el administrador deberá revisar y aceptar el paso. |
+| **Datos entrada**   | N/A                                                                                                                   |
+| **Datos salida**    | N/A                                                                                                                   |
+| **Actor**           | Emprendedor, Administrador                                                                                            |
+| **Requerimiento base** | RQ-16                                                                                                              |
+| **Precondiciones**  | El emprendedor y el administrador deben haber iniciado sesión.<br>El emprendedor debe dirigirse al apartado de Workflow para ver el contenido. |
+| **Postcondiciones** | Workflow con etapas.                                                                                                  |
+| **Mockup**          | N/A                                                                                                                   |
 
-## Flujo
+# Flujo
 
-| Actor | Sistema|
-| -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
+| Actor     | Sistema                                |
+|-----------|----------------------------------------|
+| 1. El emprendedor inicia sesión y se dirige a su perfil. |                                        |
+| 2. Se dirige al Workflow. |                                        |
+| 3. El sistema muestra la interfaz del Workflow. |                                        |
 
+# Excepciones
 
-## Excepciones
-
-| Paso | Solución|
-| -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| Paso | Solución |
+|------|----------|
+|      |          |
