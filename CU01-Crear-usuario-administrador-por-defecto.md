@@ -5,7 +5,7 @@
 |----------------------|-------------------------------------------|
 | Autor                | @Jhonatan 11/09/2024                      |
 | Nombre               | Crear usuario administrador por defecto   |
-| Descripción          | El sistema creará automáticamente un usuario administrador con datos básicos: Nombres, Apellidos, Teléfono, Fecha de nacimiento, Correo y Contraseña. |
+| Descripción          | El desarrollador creará un usuario administrador con datos básicos: Nombres, Apellidos, Teléfono, Fecha de nacimiento, Correo y Contraseña. |
 | Datos salida         | Usuario administrador creado              |
 | Actor                | Sistema                                  |
 | Requerimiento base   | RQ-01                                     |
