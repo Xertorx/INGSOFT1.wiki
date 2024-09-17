@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | @Jhonatan 12/09/2024 |
 | Nombre | Crear planes |
-| Descripción |El administrador podrá crear los planes para el emprendedor, tendrán titulo, descripción y precio |
+| Descripción |El administrador podrá crear los planes para el emprendedor mediante su rol, tendrá un panel de administrador, tendrán titulo, descripción y precio |
 | Datos salida| N/A  |
 | Actor | Administrador|
 | Requerimiento  base  | RQ-07|
