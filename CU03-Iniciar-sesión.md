@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan 11/09/2024 |
-| Nombre | Iniciar Sesion |
-| Descripción | El sistema debe permitir iniciar sesión mediante el correo y contraseña registrados. |
+| Nombre | Iniciar Sesión |
+| Descripción | El sistema debe permitir iniciar sesión ingresando en los espacios destinados el correo y contraseña registrados. |
 | Datos salida| Sesión Iniciada|
 | Actor | Usuario|
 | Requerimiento  base  | RQ-02|
@@ -25,4 +25,4 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1. Error en el inicio de sesion|Solicitar ingresar nuevamente los datos ingresados |
+| 1. Error en el inicio de sesión por escribir el correo o la contraseña incorrecta|Solicitar ingresar nuevamente los datos ingresados |
