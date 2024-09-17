@@ -5,11 +5,11 @@
 | -----| ---- |
 | Autor | @Jhonatan- 11/09/2024 |
 | Nombre | Sesión cerrada |
-| Descripción | El sistema permitirá a los usuarios cerrar su sesión de forma segura. |
+| Descripción | El sistema permitirá a los usuarios cerrar su sesión de forma segura mediante un botón que que diga "cerrar sesión". |
 | Datos salida| N/A   |
 | Actor | Usuario|
 | Requerimiento  base  | RQ-04|
-| Precondiciones  | El usuario debe estar logueado. |
+| Precondiciones  | El usuario debe ingresar el correo y la contraseña correcta en la pagina. |
 | Postcondiciones | La sesión se cierra correctamente.  |
 | Mockup| N/A |
 
