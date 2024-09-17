@@ -16,7 +16,7 @@
 #### Flujo
 | Actor                | Sistema                                  |
 |----------------------|------------------------------------------|
-|                      | 1. El sistema crea automáticamente un usuario administrador con los datos especificados |
+|                      | 1. El administrador creara automáticamente un usuario administrador con los datos especificados |
 |                      | 2. El sistema asigna al usuario el rol de administrador por defecto |
 
 #### Excepciones
