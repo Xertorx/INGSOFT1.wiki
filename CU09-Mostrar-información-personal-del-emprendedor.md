@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan 12/09/2024 |
-| Nombre | Mostrar Información Personal del Emprendedor mediante una ventana emergente o una pagina titulada "información personal"|
-| Descripción | El sistema mostrará la información personal del emprendedor en su perfil. |
+| Nombre | Mostrar Información Personal del Emprendedor |
+| Descripción | El sistema mostrará la información personal del emprendedor en su perfil mediante una ventana emergente o una pagina titulada "información personal". |
 | Datos salida| Información personal del emprendedor. |
 | Actor | Emprendedor|
 | Requerimiento  base  | RQ-10|
