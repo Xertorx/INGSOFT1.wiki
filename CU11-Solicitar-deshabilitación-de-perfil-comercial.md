@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
+| Autor | @Jhonatan 17/09/2024 |
 | Nombre | Solicitar Deshabilitación de Perfil Comercial |
 | Descripción |El emprendedor podrá solicitar la deshabilitación de su perfil comercial desde su cuenta. |
 | Datos salida| Solicitud de deshabilitación registrada. |
