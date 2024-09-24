@@ -18,6 +18,9 @@ ___
 ___
 
 **Formatos**
+
+___
+**Pruebas** 
 * [Plan de pruebas]()
 
 
