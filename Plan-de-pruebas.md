@@ -6,9 +6,9 @@ Fecha: [23/09/2024]
 
 
 ## Tabla de contenido
-|--------|-----------|
-|Historial de Versiones| 4|
-|Información del Proyecto	|4|
+
+|Historial de Versiones| 4 |
+|Información del Proyecto	| 4 |
 |Aprobaciones	|4|
 |Resumen Ejecutivo	|5|
 |Alcance de las Pruebas	|5|
