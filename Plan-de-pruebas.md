@@ -1,8 +1,8 @@
-Plan de pruebas de software
+# Plan de pruebas de software
 
 
- [Proyecto de Gestión de Emprendimientos]
-Fecha: [23/09/2024]
+ ## [Proyecto de Gestión de Emprendimientos]
+## Fecha: [23/09/2024]
 
 |Tabla de contenido |           |
 |-------------------|-----------|
