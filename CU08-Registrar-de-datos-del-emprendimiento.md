@@ -1,10 +1,10 @@
-### Registro de datos del emprendimiento	
+### Registrar de datos del emprendimiento	
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @Jhonatan 12/09/2024 |
-| Nombre | Registro de Emprendimiento |
+| Nombre | Registrar datos de Emprendimiento |
 | Descripción | El sistema permitirá a los usuarios registrar un emprendimiento nuevo proporcionando la información requerida como nombre del emprendimiento, Nit, descripción, categoría, Ubicación, Fecha de fundación, Estado del emprendimiento, Logo o imagen representativa, Redes sociales, Teléfono, Correo Electrónico . |
 | Datos salida| Confirmación del registro del emprendimiento.  |
 | Actor | Emprendedor|
