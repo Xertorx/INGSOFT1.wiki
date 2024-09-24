@@ -6,7 +6,7 @@ Fecha: [23/09/2024]
 
 
 ## Tabla de contenido
-
+|-------------------|
 |Historial de Versiones| 4 |
 |Información del Proyecto	| 4 |
 |Aprobaciones	|4|
@@ -36,6 +36,7 @@ Fecha: [23/09/2024]
 |Dependencias y Riesgos	|14|
 |Referencias	|15 |
 |Glosario	| 15| 
+|-------------------|
 
 ## Historial de Versiones
 Fecha
