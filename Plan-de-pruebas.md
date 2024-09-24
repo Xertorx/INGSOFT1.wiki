@@ -4,39 +4,39 @@ Plan de pruebas de software
  [Proyecto de Gestión de Emprendimientos]
 Fecha: [23/09/2024]
 
+|Tabla de contenido | |
+|-------|-----------|
 
-## Tabla de contenido
-|-------------------|
-|Historial de Versiones| 4 |
-|Información del Proyecto	| 4 |
-|Aprobaciones	|4|
-|Resumen Ejecutivo	|5|
-|Alcance de las Pruebas	|5|
-|Elementos de Pruebas	|5|
-|Nuevas Funcionalidades a Probar	|6|
-|Pruebas de Regresión	|6|
-|Funcionalidades a No Probar	|7|
-|Enfoque de Pruebas (Estrategia)	|7|
-|Criterios de Aceptación o Rechazo	|8|
-|Criterios de Aceptación o Rechazo	|8|
-|Criterios de Suspensión	|8|
-|Criterios de Reanudación	|9|
-|Entregables	|9|
-|Recursos	|10|
-|Requerimientos de Entornos – Hardware	|10|
-|Requerimientos de Entornos – Software	|10|
-|Herramientas de Pruebas Requeridas	|11|
-|Personal	|11|
-|Entrenamiento	|12|
-|Planificación y Organización	|12|
-|Procedimientos para las Pruebas	|12|
-|Matriz de Responsabilidades	|13|
-|Cronograma	|13|
-|Premisas	|14|
-|Dependencias y Riesgos	|14|
-|Referencias	|15 |
-|Glosario	| 15| 
-|-------------------|
+|Historial de Versiones   | 4 |
+|Información del Proyecto | 4 |
+|Aprobaciones	          | 4 |
+|Resumen Ejecutivo	  | 5 |
+|Alcance de las Pruebas   | 5 |
+|Elementos de Pruebas	  | 5 |
+|Nuevas Funcionalidades a Probar| 6 |
+|Pruebas de Regresión	  | 6 |
+|Funcionalidades a No Probar	| 7 |
+|Enfoque de Pruebas (Estrategia)	| 7 |
+|Criterios de Aceptación o Rechazo	| 8 |
+|Criterios de Aceptación o Rechazo	| 8 |
+|Criterios de Suspensión	| 8 |
+|Criterios de Reanudación	| 9 |
+|Entregables	| 9 |
+|Recursos	| 10 |
+|Requerimientos de Entornos – Hardware	| 10 |
+|Requerimientos de Entornos – Software	| 10 |
+|Herramientas de Pruebas Requeridas	| 11 |
+|Personal	| 11 |
+|Entrenamiento	| 12 |
+|Planificación y Organización	| 12 |
+|Procedimientos para las Pruebas	| 12 |
+|Matriz de Responsabilidades	| 13 |
+|Cronograma	| 13 |
+|Premisas	| 14 |
+|Dependencias y Riesgos	| 14 |
+|Referencias	| 15 |
+|Glosario	| 15 | 
+
 
 ## Historial de Versiones
 Fecha
