@@ -21,7 +21,7 @@ ___
 
 ___
 **Pruebas** 
-* [Plan de pruebas]()
+* [Plan de pruebas](https://github.com/Xertorx/INGSOFT1/wiki/Plan-de-pruebas)
 
 
 
