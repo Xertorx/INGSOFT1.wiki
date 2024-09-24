@@ -37,7 +37,7 @@ Dependencias y Riesgos	14
 Referencias	15
 Glosario	15
 
-# Historial de Versiones
+## Historial de Versiones
 Fecha
 Versión
 Autor
