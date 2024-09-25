@@ -1,4 +1,4 @@
-### Buscador de emprendimientos
+### Buscar emprendimientos
 ## Identificación
 
 | Campo| Información|
