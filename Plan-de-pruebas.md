@@ -38,14 +38,9 @@
 
 
 ## Historial de Versiones
-Fecha
-Versión
-Autor
-Organización
-Descripción
-23/09/2024
-1.0
-Jhonatan Ortiz, Juan Loaiza
+|Fecha     |Versión|Autor|Organización|Descripción|
+|----------|-------|------|-----------|------------|
+|23/09/2024|1.0    |Jhonatan Ortiz, Juan Loaiza|   |
 
 
 Versión inicial del Plan
