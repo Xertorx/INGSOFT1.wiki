@@ -57,6 +57,7 @@ Información del Proyecto
 
 Aprobaciones
 |Nombre y Apellido|  Cargo Departamento u Organización | Fecha| Firma|
+|-----------------|------------------------------------|------|------|
 |                 |                                    |      |      |
 |                 |                                    |      |      |
 |                 |                                    |      |      |
