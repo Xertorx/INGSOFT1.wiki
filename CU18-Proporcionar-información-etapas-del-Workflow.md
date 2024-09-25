@@ -1,10 +1,10 @@
-### Proporcionar información y cargar archivos por etapa del Workflow
+### Proporcionar información etapas del Workflow
 # Identificación
 
 | Campo               | Información                                                                                                           |
 |---------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Autor**           | @Juan - 12/09/2024                                                                                                    |
-| **Nombre**          | Proporcionar información y cargar archivos por etapa del Workflow                                                      |
+| **Nombre**          | Proporcionar información etapas del Workflow                                                    |
 | **Descripción**     | En cada paso o etapa contará con:<br>- Título de la etapa<br>- Descripción de la etapa<br>- Estado en que se encuentra<br>- Cuadro de texto para ingresar la información solicitada por etapa<br>- Opción de cargar un archivo (Word, Excel o PDF). |
 | **Datos entrada**   | N/A                                                                                                                   |
 | **Datos salida**    | Estado de la etapa                                                                                                    |
