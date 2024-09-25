@@ -40,34 +40,27 @@
 ## Historial de Versiones
 |Fecha     |Versión|Autor|Organización|Descripción|
 |----------|-------|------|-----------|------------|
-|23/09/2024|1.0    |Jhonatan Ortiz, Juan Loaiza|   |
+|23/09/2024|1.0    |Jhonatan Ortiz, Juan Loaiza|Versión inicial del Plan   |
 
 
-Versión inicial del Plan
+
 
 Información del Proyecto
-Empresa / Organización
-Universidad Central
-Proyecto
-Gestión de Emprendimientos
-Fecha de preparación
-23/09/2024
-Cliente
-
-
-Patrocinador principal
-
-Gerente / Líder de Proyecto
-Jhonatan Ortiz, Juan Loaiza 
-Gerente / Líder de Pruebas de Software
-Jhonatan Ortiz, Juan Loaiza
+|------------|------|
+|Empresa/Organización|Universidad Central|
+|Proyecto|Gestión de Emprendimientos|
+|Fecha de preparación|23/09/2024|
+|Cliente| |
+|Patrocinador principal| |
+|Gerente / Líder de Proyecto|Jhonatan Ortiz, Juan Loaiza| 
+|Gerente / Líder de Pruebas de Software|Jhonatan Ortiz, Juan Loaiza|
 
 Aprobaciones
-Nombre y Apellido
-Cargo
-Departamento u Organización
-Fecha
-Firma
+|Nombre y Apellido|  Cargo Departamento u Organización | Fecha| Firma|
+|                 |                                    |      |      |
+|                 |                                    |      |      |
+|                 |                                    |      |      |
+|                 |                                    |      |      |
 
 ## Resumen Ejecutivo 
 Este plan de pruebas establece las directrices para la validación de las funcionalidades del sistema de Gestión de Emprendimientos. El objetivo es garantizar la calidad del sistema y que cumpla con los requisitos definidos. Se probarán los módulos de registro de emprendimientos, asignación de planes de ecommerce, gestión de emprendedores y su perfil comercial, así como la deshabilitación de perfiles comerciales. La estrategia incluye pruebas de regresión y pruebas específicas de nuevas funcionalidades.
