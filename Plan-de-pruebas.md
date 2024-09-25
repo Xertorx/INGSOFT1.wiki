@@ -46,8 +46,9 @@
 
 
 Información del Proyecto
-|------------|------|
+
 |Empresa/Organización|Universidad Central|
+|------------|------|
 |Proyecto|Gestión de Emprendimientos|
 |Fecha de preparación|23/09/2024|
 |Cliente| |
