@@ -1,4 +1,4 @@
-### Mostrar tarjetas de emprendimientos
+### Visualizar tarjetas de emprendimientos
 ## Identificación
 
 | Campo| Información|
