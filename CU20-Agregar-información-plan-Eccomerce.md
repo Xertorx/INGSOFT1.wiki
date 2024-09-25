@@ -1,10 +1,10 @@
-### Agregar imágenes y descripción para emprendimiento
+### Agregar información plan Eccomerce
 # Identificación
 
 | Campo               | Información                                                                                                           |
 |---------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Autor**           | @Juan - 12/09/2024                                                                                                    |
-| **Nombre**          | Agregar imágenes y descripción para emprendimiento                                                                    |
+| **Nombre**          | Agregar información plan Eccomerce                                                                   |
 | **Descripción**     | El emprendedor, luego de escoger el plan Ecommerce, tendrá la opción de agregar una imagen para un banner (no mayor a 20 MB), el nombre del emprendimiento, la descripción del emprendimiento y 3 imágenes (no mayores a 15 MB cada una) para ser cargadas en el carrusel de imágenes. Esta información será cargada en el espacio de emprendimientos. |
 | **Datos entrada**   | Imagen del emprendimiento, Nombre del emprendimiento, Descripción del emprendimiento, 3 imágenes del emprendimiento. |
 | **Datos salida**    | Espacio en el Ecommerce con la información cargada.                                                                  |
