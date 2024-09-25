@@ -4,9 +4,8 @@
  ## [Proyecto de Gestión de Emprendimientos]
 ## Fecha: [23/09/2024]
 
-
-|-------------------|-----------|
 |Tabla de contenido |           |
+|-------------------|-----------|
 |Historial de Versiones     | 4 |
 |Información del Proyecto   | 4 |
 |Aprobaciones	            | 4 |
@@ -46,10 +45,9 @@
 
 
 
-Información del Proyecto
-
-|Empresa/Organización|Universidad Central|
+|Información del Proyecto||
 |------------|------|
+|Empresa/Organización|Universidad Central|
 |Proyecto|Gestión de Emprendimientos|
 |Fecha de preparación|23/09/2024|
 |Cliente| |
