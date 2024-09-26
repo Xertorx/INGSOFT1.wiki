@@ -19,7 +19,7 @@
 | Actor  | Sistema                                                                                  |
 |--------|-------------------------------------------------------------------------------------------|
 | 1. El usuario selecciona la categoría.                                                             |
-| 2. Muestra los emprendimientos relacionados a esa categoría.                                        |
+|                                 | 2. Muestra los emprendimientos relacionados a esa categoría.       |
 
 ## Excepciones
 
