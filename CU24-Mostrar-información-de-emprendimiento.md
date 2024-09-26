@@ -1,28 +1,30 @@
 ### Mostrar información de emprendimiento
 ## Identificación
 
-| Campo| Información|
-| -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
+# Identificación
+
+| Campo                | Información                                                                                                                                                             |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Autor**            | "@Juan -12/09/2024"                                                                                                                                                      |
+| **Nombre**           | Mostrar información del emprendimiento                                                                                                                                  |
+| **Descripción**      | El sistema mostrará la información registrada en el Caso de Uso CU08 "Registro de emprendimiento" en una ventana dedicada exclusivamente a visualizar los detalles de ese emprendimiento. Esta ventana permitirá al usuario visualizar de manera clara y organizada toda la información relevante del emprendimiento seleccionado. |
+| **Datos entrada**    | N/A                                                                                                                                                                      |
+| **Datos salida**     | Información del emprendimiento                                                                                                                                           |
+| **Actor**            | Usuarios                                                                                                                                                                 |
+| **Requerimiento base** | RQ-21                                                                                                                                                                   |
+| **Precondiciones**   | Deben existir emprendimientos registrados                                                                                                                                |
+| **Postcondiciones**  | N/A                                                                                                                                                                      |
+| **Mockup**           | N/A                                                                                                                                                                      |
 
 ## Flujo
 
-| Actor | Sistema|
-| -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
-
+| Actor  | Sistema                                                                                  |
+|--------|-------------------------------------------------------------------------------------------|
+| 1. Da click en "Ver" dentro de la tarjeta de emprendimiento.                                        |
+| 2. Muestra la información cargada del emprendimiento.                                               |
 
 ## Excepciones
 
-| Paso | Solución|
-| -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| Paso | Solución                                                                                              |
+|------|-------------------------------------------------------------------------------------------------------|
+| N/A  | N/A                                                                                                   |
