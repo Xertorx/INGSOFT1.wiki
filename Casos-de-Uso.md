@@ -24,8 +24,8 @@
 | [CU-19](https://github.com/Xertorx/INGSOFT1/wiki/CU19-Validar-etapas-del-Workflow) | Ver y Validar etapas del Workflow                | Alta      |
 | [CU-20](https://github.com/Xertorx/INGSOFT1/wiki/CU20-Agregar-informaci%C3%B3n-plan-Eccomerce) | Agregar imágenes y descripción para emprendimiento | Media     |
 | [CU-21](https://github.com/Xertorx/INGSOFT1/wiki/CU21-Cargar-Emprendimiento-en-Ecommerce) | Cargar Emprendimiento en Ecommerce                | Alta      |
-| [CU-22](https://github.com/Xertorx/INGSOFT1/wiki/CU23-Mostrar-tarjetas-de-emprendimientos) | Visualizar tarjetas de emprendimientos              | Media     |
-| [CU-23](https://github.com/Xertorx/INGSOFT1/wiki/CU24-Mostrar-informaci%C3%B3n-de-emprendimiento) | Visualizar información de emprendimiento            | Alta      |
-| [CU-24](https://github.com/Xertorx/INGSOFT1/wiki/CU25-Buscador-de-emprendimientos) | Buscador de emprendimientos                      | Media     |
-| [CU-25](https://github.com/Xertorx/INGSOFT1/wiki/CU26-Categor%C3%ADa-de-Emprendimientos) | Categoría de Emprendimientos                     | Media     |
+| [CU-22](https://github.com/Xertorx/INGSOFT1/wiki/CU22-Visualizar-tarjetas-de-emprendimientos) | Visualizar tarjetas de emprendimientos              | Media     |
+| [CU-23](https://github.com/Xertorx/INGSOFT1/wiki/CU23-Mostrar-informaci%C3%B3n-de-emprendimiento) | Visualizar información de emprendimiento            | Alta      |
+| [CU-24](https://github.com/Xertorx/INGSOFT1/wiki/CU24-Buscar-emprendimientos) | Buscador de emprendimientos                      | Media     |
+| [CU-25](https://github.com/Xertorx/INGSOFT1/wiki/CU25-Categor%C3%ADa-de-Emprendimientos) | Categoría de Emprendimientos                     | Media     |
 
