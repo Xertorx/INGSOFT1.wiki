@@ -25,4 +25,3 @@
 | RQ-19  | Si el usuario ingresó por el plan normal, tendrá acceso inmediato al Ecommerce, si ingresó por medio del plan de consultoría al finalizar el proceso se solicitará la información anterior para cargarla en su espacio en el ecommerce. | Desarrollador | Emprendedores |
 | RQ-20  | El sistema mostrará la información de los emprendimientos en tarjetas en el apartado de Emprendimientos, además tendrá un botón de direccionamiento a la información completa del emprendimiento (Información del RQ-19). La tarjeta del emprendimiento contendrá una imagen y un título. | Desarrollador | Usuarios |
 | RQ-21  | El sistema tendrá un buscador y una opción de categoría para buscar específicamente los emprendimientos. | Desarrollador | Usuarios |
-| RQ-22  | El administrador deberá validar que el contenido, imágenes y productos del emprendimiento registrado sea apto para el público. | Desarrollador | Administrador |
