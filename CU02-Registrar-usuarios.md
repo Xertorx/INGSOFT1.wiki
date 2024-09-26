@@ -4,7 +4,7 @@
 |Campo|Informacion|
 |----|------|
 | Autor | @Jhonatan 11/09/2024|
-| Caso de Uso | Registro de usuarios |
+| Caso de Uso | Registrar usuarios |
 | Descripción | Se requiere que el sistema permita el registro de emprendedores dentro del sistema. El proceso de registro de un emprendedor incluye la recopilación y validación de información esencial, como  Nombres, Apellidos, Correo electrónico, Tipo de documento, Número de documento, Número de teléfono y Fecha de nacimiento. |
 | Datos salida| Registro de Usuario dentro del sistema  |
 | Actor | Usuario Emprendedor|
