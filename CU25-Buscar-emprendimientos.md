@@ -1,28 +1,30 @@
 ### Buscar emprendimientos
 ## Identificación
 
-| Campo| Información|
-| -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
+# Identificación
+
+| Campo                | Información                                                                                                                                                             |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Autor**            | "@Juan -12/09/2024"                                                                                                                                                      |
+| **Nombre**           | Buscador de Emprendimientos                                                                                                                                              |
+| **Descripción**      | El sistema permitirá a los usuarios buscar el emprendimiento por su nombre, mediante un buscador que se encontrará siempre en la parte superior de la página web.         |
+| **Datos entrada**    | Nombre del emprendimiento                                                                                                                                                |
+| **Datos salida**     | Resultados                                                                                                                                                               |
+| **Actor**            | Usuarios                                                                                                                                                                 |
+| **Requerimiento base** | RQ-21                                                                                                                                                                   |
+| **Precondiciones**   | Emprendimientos registrados                                                                                                                                              |
+| **Postcondiciones**  | Muestra la información cargada del emprendimiento.                                                                                                                       |
+| **Mockup**           | N/A                                                                                                                                                                      |
 
 ## Flujo
 
-| Actor | Sistema|
-| -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
-
+| Actor  | Sistema                                                                                  |
+|--------|-------------------------------------------------------------------------------------------|
+| 1. Ingresa el nombre del emprendimiento a buscar.                                                  |
+|                                   |2. Muestra los resultados de los emprendimientos con ese nombre. |
 
 ## Excepciones
 
-| Paso | Solución|
-| -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| Paso | Solución                                                                                              |
+|------|-------------------------------------------------------------------------------------------------------|
+| 1. No se encuentra ningún emprendimiento asociado | Ingrese nuevamente el nombre.                                                                  |
