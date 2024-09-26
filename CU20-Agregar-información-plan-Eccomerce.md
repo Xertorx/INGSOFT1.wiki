@@ -20,7 +20,7 @@
 |-----------|----------------------------------------|
 | 1. El emprendedor inicia sesión. |                                        |
 | 2. El emprendedor elige el plan Ecommerce. |                                        |
-|  |                                        |3. El sistema muestra la pantalla con la información para registrar el emprendimiento.
+|  |    3. El sistema muestra la pantalla con la información para registrar el emprendimiento.                                    |
 | 4. El emprendedor llena los datos del emprendimiento. |                                        |
 |  |  5. El sistema muestra la pantalla con la información registrada en el Ecommerce.                                      |
 
