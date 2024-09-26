@@ -1,28 +1,29 @@
-### Cargar Emprendimiento en Ecommerce
-## Identificación
+#Cargar Emprendimiento en Ecommerce
+# Identificación
 
-| Campo| Información|
-| -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
+| Campo                | Información                                                                                                                                                          |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Autor**            | "@Juan -12/09/2024"                                                                                                                                                   |
+| **Nombre**           | Cargar el emprendimiento a Ecommerce                                                                                                                                  |
+| **Descripción**      | El emprendedor tendrá la opción de cargar la información guardada de su emprendimiento mediante un botón en el apartado de su Información de perfil, el cual le permitirá poner visible su emprendimiento en el ecommerce. |
+| **Datos entrada**    | N/A                                                                                                                                                                  |
+| **Datos salida**     | Tarjeta de Emprendimiento                                                                                                                                             |
+| **Actor**            | Emprendedor                                                                                                                                                          |
+| **Requerimiento base** | RQ-19                                                                                                                                                               |
+| **Precondiciones**   | El usuario debe haber guardado la información solicitada para el emprendimiento.                                                                                      |
+| **Postcondiciones**  | Se mostrará la información cargada en el espacio de ecommerce.                                                                                                        |
+| **Mockup**           | N/A                                                                                                                                                                  |
 
 ## Flujo
 
-| Actor | Sistema|
-| -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
-
+| Actor  | Sistema                                                                                                    |
+|--------|------------------------------------------------------------------------------------------------------------|
+| 1. El actor ingresa a su perfil en el apartado de emprendimiento.                                                    |
+| 2. Da click en cargar emprendimiento.                                                                                |
+| 3. El sistema cargará la información guardada en el apartado de ecommerce.                                           |
 
 ## Excepciones
 
-| Paso | Solución|
-| -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
+| Paso | Solución                                                                                                 |
+|------|----------------------------------------------------------------------------------------------------------|
+| 2. No se encuentra información cargada del emprendimiento | Solicitar al emprendedor cargar información antes de cargar el emprendimiento a ecommerce. |
