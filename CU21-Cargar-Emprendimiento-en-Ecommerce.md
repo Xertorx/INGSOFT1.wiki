@@ -20,7 +20,7 @@
 |--------|------------------------------------------------------------------------------------------------------------|
 | 1. El actor ingresa a su perfil en el apartado de emprendimiento.                                                    |
 | 2. Da click en cargar emprendimiento.                                                                                |
-| 3. El sistema cargará la información guardada en el apartado de ecommerce.                                           |
+|                                           |3. El sistema cargará la información guardada en el apartado de ecommerce. |
 
 ## Excepciones
 
