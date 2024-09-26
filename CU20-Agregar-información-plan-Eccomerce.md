@@ -5,7 +5,7 @@
 |---------------------|-----------------------------------------------------------------------------------------------------------------------|
 | **Autor**           | @Juan - 12/09/2024                                                                                                    |
 | **Nombre**          | Agregar información plan Ecommerce                                                                   |
-| **Descripción**     | El emprendedor, luego de escoger el plan Ecommerce, tendrá la opción de agregar una imagen para un banner (no mayor a 20 MB), el nombre del emprendimiento, la descripción del emprendimiento y 3 imágenes (no mayores a 15 MB cada una) para ser cargadas en el carrusel de imágenes. Esta información será cargada en el espacio de emprendimientos. |
+| **Descripción**     | El emprendedor, luego de escoger el plan Ecommerce, tendrá la opción de agregar una imagen para un banner (no mayor a 20 MB), el nombre del emprendimiento, la descripción del emprendimiento y 3 imágenes (no mayores a 15 MB cada una) para ser cargadas en el carrusel de imágenes. El emprendedor tendra la opcion de guardar la información o cargar directamente la información al eccomerce. |
 | **Datos entrada**   | Imagen del emprendimiento, Nombre del emprendimiento, Descripción del emprendimiento, 3 imágenes del emprendimiento. |
 | **Datos salida**    | Espacio en el Ecommerce con la información cargada.                                                                  |
 | **Actor**           | Emprendedor                                                                                                          |
