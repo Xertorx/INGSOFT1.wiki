@@ -21,7 +21,7 @@
 | Actor  | Sistema                                                                                  |
 |--------|-------------------------------------------------------------------------------------------|
 | 1. Da click en "Ver" dentro de la tarjeta de emprendimiento.                                        |
-| 2. Muestra la información cargada del emprendimiento.                                               |
+|                                          |2. Muestra la información cargada del emprendimiento.      |
 
 ## Excepciones
 
