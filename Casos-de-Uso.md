@@ -20,7 +20,7 @@
 | [CU-15](https://github.com/Xertorx/INGSOFT1/wiki/CU15-Ver-Informaci%C3%B3n-adicional-de-emprendimientos) | Ver Información adicional de emprendimientos     | Alta      |
 | [CU-16](https://github.com/Xertorx/INGSOFT1/wiki/CU16--Mostrar-emprendimientos-en-el-WorkFlow-y-Ecommerce) | Mostrar emprendimientos en el WorkFlow y Ecommerce | Alta      |
 | [CU-17](https://github.com/Xertorx/INGSOFT1/wiki/CU17-Gestionar-Workflow-del-plan-de-consultor%C3%ADa) | Gestionar Workflow del plan de consultoría        | Alta      |
-| [CU-18](https://github.com/Xertorx/INGSOFT1/wiki/CU18-Proporcionar-informaci%C3%B3n-y-cargar-archivos-por-etapa-del-Workflow) | Proporcionar información y cargar archivos por etapa del Workflow | Alta      |
+| [CU-18](https://github.com/Xertorx/INGSOFT1/wiki/CU18-Proporcionar-informaci%C3%B3n-etapas-del-Workflow) | Proporcionar información y cargar archivos por etapa del Workflow | Alta      |
 | [CU-19](https://github.com/Xertorx/INGSOFT1/wiki/CU19-Validar-etapas-del-Workflow) | Ver y Validar etapas del Workflow                | Alta      |
 | [CU-20](https://github.com/Xertorx/INGSOFT1/wiki/CU20-Agregar-im%C3%A1genes-y-descripci%C3%B3n-para-emprendimiento) | Agregar imágenes y descripción para emprendimiento | Media     |
 | [CU-21](https://github.com/Xertorx/INGSOFT1/wiki/CU21-Cargar-Emprendimiento-en-Ecommerce) | Cargar Emprendimiento en Ecommerce                | Alta      |
