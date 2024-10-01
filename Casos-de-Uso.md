@@ -10,7 +10,7 @@
 | [CU-05](https://github.com/Xertorx/INGSOFT1/wiki/CU05-Crear-usuarios-administrador) | Crear usuarios administradores                   | Alta      |
 | [CU-06](https://github.com/Xertorx/INGSOFT1/wiki/CU06-Visualizar-y-modificar-usuarios-registrados) | Visualizar y Modificar usuarios registrados      | Media     |
 | [CU-07](https://github.com/Xertorx/INGSOFT1/wiki/CU07-Crear-planes) | Crear Planes                                     | Alta      |
-| [CU-08](https://github.com/Xertorx/INGSOFT1/wiki/CU08-Registro-de-datos-del-emprendimiento) | Registro de datos del emprendimiento              | Alta      |
+| [CU-08](https://github.com/Xertorx/INGSOFT1/wiki/CU08-Registrar-de-datos-del-emprendimiento) | Registro de datos del emprendimiento              | Alta      |
 | [CU-09](https://github.com/Xertorx/INGSOFT1/wiki/CU09-Mostrar-informaci%C3%B3n-personal-del-emprendedor) | Mostrar información personal del emprendedor      | Media     |
 | [CU-10](https://github.com/Xertorx/INGSOFT1/wiki/CU10-modificar-informaci%C3%B3n-personal-del-emprendedor) | Modificar información personal del emprendedor    | Media     |
 | [CU-11](https://github.com/Xertorx/INGSOFT1/wiki/CU11-Solicitar-deshabilitaci%C3%B3n-de-perfil-comercial) | Solicitar deshabilitación de perfil comercial     | Media     |
