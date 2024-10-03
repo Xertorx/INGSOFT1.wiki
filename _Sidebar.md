@@ -16,10 +16,6 @@ ___
 * [Diseño UML de la solución](https://github.com/Xertorx/INGSOFT1/wiki/Dise%C3%B1o-UML-de-la-Solucion)
 
 ___
-
-**Formatos**
-
-___
 **Pruebas** 
 * [Plan de pruebas](https://github.com/Xertorx/INGSOFT1/wiki/Plan-de-pruebas)
 
