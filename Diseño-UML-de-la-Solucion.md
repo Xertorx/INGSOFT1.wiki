@@ -1,7 +1,8 @@
 # Diseño UML del proyecto
 
 Diagrama de clases
-![Diagrama en blanco - Diagrama de Clases](https://github.com/user-attachments/assets/f46b7593-7f4c-4418-b4bb-12cc399e81c4)
+![Diagrama en blanco - Diagrama de Clases](https://github.com/user-attachments/assets/7a6c2ab5-7b5b-477f-84d4-8177a29a354e)
+
 
 
 Diagrama casos de uso
