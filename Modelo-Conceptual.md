@@ -1,3 +1,3 @@
 # Modelo Conceptual
-![Diagrama Gestion de emprendimiento](https://github.com/user-attachments/assets/86c5b924-f750-43c3-85fb-fdabcdec4a8d)
 
+![Diagrama en blanco - Diagrama de Clases (1)](https://github.com/user-attachments/assets/5b7be2c8-4a09-43ea-a734-04102b2f4926)
