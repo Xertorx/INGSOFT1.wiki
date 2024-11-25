@@ -6,3 +6,6 @@ En el siguiente link se puede encontrar en plan de pruebas de software de nuestr
 En el siguiente link se puede encontrar nuestros casos de prueba 
 <br>[Casos de prueba.xlsx](https://github.com/user-attachments/files/17217654/Casos.de.prueba.xlsx)</br>
 
+# Ejecución de pruebas
+En el siguiente link se puede encontrara las pruebas ejecutadas
+<br>[Ejecucion de Pruebas.xlsx](https://github.com/user-attachments/files/17897370/Ejecucion.de.Pruebas.xlsx)</br>
